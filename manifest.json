@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-22T19:54:34.260Z",
+  "generatedAt": "2026-12-23T19:34:52.263Z",
   "guides": [
+    {
+      "id": "2026-10-03-what-nobody-sees-is-shaping-you-peoria-crew-guide",
+      "sermonLinkId": 1378,
+      "sermonId": 538,
+      "linkTypeId": 8,
+      "linkTypeKey": "peoria-crew-guide",
+      "campus": "Peoria",
+      "kind": "crew-guide",
+      "sermonDate": "2026-10-03",
+      "sermonTitle": "What Nobody Sees Is Shaping You",
+      "sermonSubtitle": "Week 4",
+      "seriesTitle": "Upside Down",
+      "thumbnailUrl": "https://phc.events/api/mp/files/c1d9b454-b9ef-4d67-a726-9458125e7c90",
+      "videoUrl": "https://www.youtube.com/watch?v=AwKqd-RCYP4",
+      "warnings": 0
+    },
+    {
+      "id": "2026-10-03-what-nobody-sees-is-shaping-you-heart-crew-guide",
+      "sermonLinkId": 1377,
+      "sermonId": 538,
+      "linkTypeId": 4,
+      "linkTypeKey": "heart-crew-guide",
+      "campus": "Glendale",
+      "kind": "crew-guide",
+      "sermonDate": "2026-10-03",
+      "sermonTitle": "What Nobody Sees Is Shaping You",
+      "sermonSubtitle": "Week 4",
+      "seriesTitle": "Upside Down",
+      "thumbnailUrl": "https://phc.events/api/mp/files/c1d9b454-b9ef-4d67-a726-9458125e7c90",
+      "videoUrl": "https://www.youtube.com/watch?v=AwKqd-RCYP4",
+      "warnings": 0
+    },
     {
       "id": "2026-11-14-why-you-can-t-stop-worrying-even-when-you-trust-god-heart-crew-guide",
       "sermonLinkId": 1361,
@@ -159,38 +191,6 @@
       "seriesTitle": "Upside Down",
       "thumbnailUrl": "https://phc.events/api/mp/files/80961652-7f2e-45d9-bd54-1e2fd1830a7b",
       "videoUrl": "https://www.youtube.com/watch?v=0AaPOUQXJUY&t=52s",
-      "warnings": 1
-    },
-    {
-      "id": "2026-09-12-when-life-doesn-t-feel-blessed-heart-crew-guide",
-      "sermonLinkId": 1321,
-      "sermonId": 535,
-      "linkTypeId": 4,
-      "linkTypeKey": "heart-crew-guide",
-      "campus": "Glendale",
-      "kind": "crew-guide",
-      "sermonDate": "2026-09-12",
-      "sermonTitle": "When Life Doesn't Feel Blessed",
-      "sermonSubtitle": "Week 1",
-      "seriesTitle": "Upside Down",
-      "thumbnailUrl": "https://phc.events/api/mp/files/3cf7ce46-f108-4346-a9bd-1bd7e867f33e",
-      "videoUrl": "https://www.youtube.com/watch?v=j2sfGS5c7EI",
-      "warnings": 2
-    },
-    {
-      "id": "2026-09-05-your-christian-resume-won-t-save-you-heart-crew-guide",
-      "sermonLinkId": 1318,
-      "sermonId": 534,
-      "linkTypeId": 4,
-      "linkTypeKey": "heart-crew-guide",
-      "campus": "Glendale",
-      "kind": "crew-guide",
-      "sermonDate": "2026-09-05",
-      "sermonTitle": "Your Christian Resume Won't Save You",
-      "sermonSubtitle": null,
-      "seriesTitle": "God Isn't Impressed",
-      "thumbnailUrl": "https://phc.events/api/mp/files/ba84bb2b-a323-4a2d-9ea7-dbc6f7de9829",
-      "videoUrl": "https://www.youtube.com/watch?v=fViqKJJCd8c",
       "warnings": 1
     }
   ],

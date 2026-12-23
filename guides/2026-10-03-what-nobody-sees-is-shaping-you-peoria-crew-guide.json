@@ -1,0 +1,409 @@
+{
+  "id": "2026-10-03-what-nobody-sees-is-shaping-you-peoria-crew-guide",
+  "date": "2026-10-03",
+  "seriesTitle": "Upside Down",
+  "sermonTitle": "What Nobody Sees Is Shaping You",
+  "speaker": "Greg Nerger",
+  "sermonScripture": null,
+  "topScriptures": [
+    {
+      "displayText": "Matthew 5:27-30",
+      "references": [
+        {
+          "book": "Matthew",
+          "bookId": "MAT",
+          "chapter": 5,
+          "verseStart": 27,
+          "verseEnd": 30
+        }
+      ]
+    },
+    {
+      "displayText": "Matthew 6:22-23",
+      "references": [
+        {
+          "book": "Matthew",
+          "bookId": "MAT",
+          "chapter": 6,
+          "verseStart": 22,
+          "verseEnd": 23
+        }
+      ]
+    },
+    {
+      "displayText": "John 8:1-11",
+      "references": [
+        {
+          "book": "John",
+          "bookId": "JHN",
+          "chapter": 8,
+          "verseStart": 1,
+          "verseEnd": 11
+        }
+      ]
+    },
+    {
+      "displayText": "1 John 1:5-10",
+      "references": [
+        {
+          "book": "1 John",
+          "bookId": "1JN",
+          "chapter": 1,
+          "verseStart": 5,
+          "verseEnd": 10
+        }
+      ]
+    }
+  ],
+  "introduction": "These questions are designed to help Crews discuss the weekend teaching while building relationships with each other and applying God's Word to our lives.",
+  "sections": [
+    {
+      "id": "sec-warm-up",
+      "title": "WARM UP",
+      "order": 1,
+      "questions": [
+        {
+          "id": "q-warm-up-1",
+          "order": 1,
+          "segments": [
+            {
+              "type": "text",
+              "text": "What makes a relationship feel safe and trustworthy to you?"
+            }
+          ]
+        },
+        {
+          "id": "q-warm-up-2",
+          "order": 2,
+          "segments": [
+            {
+              "type": "text",
+              "text": "Looking back at your notes from this week's teaching, was there anything that particularly caught your attention, challenged you, or confused you?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-know-it",
+      "title": "KNOW IT",
+      "order": 2,
+      "questions": [
+        {
+          "id": "q-know-it-1",
+          "order": 1,
+          "segments": [
+            {
+              "type": "text",
+              "text": "What do you notice about the language Jesus\nuses?"
+            }
+          ],
+          "lead": [
+            {
+              "segments": [
+                {
+                  "type": "text",
+                  "text": "Read "
+                },
+                {
+                  "type": "scripture",
+                  "displayText": "Matthew 5:27-30",
+                  "reference": {
+                    "book": "Matthew",
+                    "bookId": "MAT",
+                    "chapter": 5,
+                    "verseStart": 27,
+                    "verseEnd": 30
+                  },
+                  "references": [
+                    {
+                      "book": "Matthew",
+                      "bookId": "MAT",
+                      "chapter": 5,
+                      "verseStart": 27,
+                      "verseEnd": 30
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "segments": [
+                {
+                  "type": "text",
+                  "text": "Jesus doesn't shy away from hard or deeply personal subjects. He goes beneath outward actions and speaks to what is happening within\nour hearts. He connects lust, adultery, and desire, reminding\nus that following Jesus isn't simply about knowing where the line is. It's about allowing Him to transform our hearts, our desires, and the way\nwe see others."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q-know-it-2",
+          "order": 2,
+          "segments": [
+            {
+              "type": "text",
+              "text": "If Jesus invites us to make intentional changes for the sake of freedom, what is one thing you could remove, change, or create a boundary\naround this week?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-share-it",
+      "title": "SHARE IT",
+      "order": 3,
+      "questions": [
+        {
+          "id": "q-share-it-1",
+          "order": 1,
+          "segments": [
+            {
+              "type": "text",
+              "text": "What do you regularly take in that helps turn your heart toward God and bring His peace?"
+            }
+          ],
+          "lead": [
+            {
+              "segments": [
+                {
+                  "type": "text",
+                  "text": "Read "
+                },
+                {
+                  "type": "scripture",
+                  "displayText": "Matthew 6:22-23",
+                  "reference": {
+                    "book": "Matthew",
+                    "bookId": "MAT",
+                    "chapter": 6,
+                    "verseStart": 22,
+                    "verseEnd": 23
+                  },
+                  "references": [
+                    {
+                      "book": "Matthew",
+                      "bookId": "MAT",
+                      "chapter": 6,
+                      "verseStart": 22,
+                      "verseEnd": 23
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "segments": [
+                {
+                  "type": "text",
+                  "text": "Jesus reminds us that what we give our attention to can shape what is happening within us. What we continually look at, listen to, and take in can slowly form our hearts. Not everything we enjoy is harmful, but what we consistently give our attention to can disciple us, for better or worse."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q-share-it-2",
+          "order": 2,
+          "segments": [
+            {
+              "type": "text",
+              "text": "Is there something you regularly consume that God may be inviting you to pay attention to or pray about?"
+            }
+          ]
+        },
+        {
+          "id": "q-share-it-3",
+          "order": 3,
+          "segments": [
+            {
+              "type": "text",
+              "text": "What do you notice about Jesus' response to her?"
+            }
+          ],
+          "lead": [
+            {
+              "segments": [
+                {
+                  "type": "text",
+                  "text": "Read "
+                },
+                {
+                  "type": "scripture",
+                  "displayText": "John 8:1-11",
+                  "reference": {
+                    "book": "John",
+                    "bookId": "JHN",
+                    "chapter": 8,
+                    "verseStart": 1,
+                    "verseEnd": 11
+                  },
+                  "references": [
+                    {
+                      "book": "John",
+                      "bookId": "JHN",
+                      "chapter": 8,
+                      "verseStart": 1,
+                      "verseEnd": 11
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "segments": [
+                {
+                  "type": "text",
+                  "text": "This woman is brought before Jesus publicly, exposed and shamed by people who are more concerned with proving a point than protecting her dignity. Jesus doesn't ignore her sin, but He also refuses to reduce her to it. He meets her with both grace and truth. He removes condemnation and then invites her into a different way of living."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q-share-it-4",
+          "order": 4,
+          "segments": [
+            {
+              "type": "text",
+              "text": "How can we, as a church, reflect Jesus by honoring the beauty of covenant while still walking with grace and mercy alongside those who have experienced real brokenness?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-live-it",
+      "title": "LIVE IT",
+      "order": 4,
+      "questions": [
+        {
+          "id": "q-live-it-1",
+          "order": 1,
+          "segments": [
+            {
+              "type": "text",
+              "text": "If you keep feeding what you're feeding right now, in the dark or light, who are you becoming?"
+            }
+          ],
+          "lead": [
+            {
+              "segments": [
+                {
+                  "type": "text",
+                  "text": "Read "
+                },
+                {
+                  "type": "scripture",
+                  "displayText": "1 John 1:5-10",
+                  "reference": {
+                    "book": "1 John",
+                    "bookId": "1JN",
+                    "chapter": 1,
+                    "verseStart": 5,
+                    "verseEnd": 10
+                  },
+                  "references": [
+                    {
+                      "book": "1 John",
+                      "bookId": "1JN",
+                      "chapter": 1,
+                      "verseStart": 5,
+                      "verseEnd": 10
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "segments": [
+                {
+                  "type": "text",
+                  "text": "Jesus can receive our desires, struggles, and the things we've tried\nto keep hidden. The answer isn't more shame, but bringing what is hidden into the light and trusting that He is faithful to forgive and\nrestore."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q-live-it-2",
+          "order": 2,
+          "segments": [
+            {
+              "type": "text",
+              "text": "Reflect:"
+            }
+          ],
+          "subQuestions": [
+            {
+              "id": "q-live-it-2a",
+              "order": 1,
+              "label": "a",
+              "segments": [
+                {
+                  "type": "text",
+                  "text": "Jesus, what have I been feeding in secret?"
+                }
+              ]
+            },
+            {
+              "id": "q-live-it-2b",
+              "order": 2,
+              "label": "b",
+              "segments": [
+                {
+                  "type": "text",
+                  "text": "What do you want me to bring into the light?"
+                }
+              ]
+            },
+            {
+              "id": "q-live-it-2c",
+              "order": 3,
+              "label": "c",
+              "segments": [
+                {
+                  "type": "text",
+                  "text": "What is one step I can take this week toward Your freedom and\nlife?"
+                }
+              ]
+            }
+          ],
+          "lead": [
+            {
+              "segments": [
+                {
+                  "type": "text",
+                  "text": "What we feed in secret eventually shapes how we love in public."
+                }
+              ]
+            },
+            {
+              "segments": [
+                {
+                  "type": "text",
+                  "text": "The gospel is not that clean people are welcomed by Jesus. It's that Jesus makes unclean people clean. He moves toward the ashamed and the exposed. He doesn't excuse what is hurting us, but He doesn't abandon us in it either.\n\nJesus loves you enough to meet you in the mess and loves you too much to leave you there."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pullQuote": null,
+  "benediction": null,
+  "version": 1,
+  "campus": "Peoria",
+  "kind": "guide",
+  "sourceUrl": "https://phc.events/api/mp/files/89ac38a4-1afa-4863-a490-4648f3b06eca",
+  "videoUrl": "https://www.youtube.com/watch?v=AwKqd-RCYP4"
+}
